@@ -17,6 +17,6 @@
     "express": "^5.2.0"
   },
   "devDependencies": {
-    "@airbase/airbase-cli": "^3.0.0-beta.15"
+    "@airbase/airbase-cli": "^2.6.1"
   }
 }
